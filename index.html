@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hindsight Cycling — a private four-rider cycling challenge.">
+  <title>Hindsight Cycling</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101914; --panel:#19271f; --text:#f1f5ef; --muted:#b7c5ba; --accent:#a9d18e; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(ellipse at top,#263d2e 0,#101914 58%); color:var(--text); line-height:1.6; }
+    main { width:min(880px,calc(100% - 36px)); margin:0 auto; padding:76px 0 48px; }
+    .eyebrow { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:.25rem 0 0; font-size:clamp(2.8rem,9vw,5.2rem); line-height:1.02; letter-spacing:-.055em; }
+    .tagline { margin:18px 0 38px; color:var(--muted); font-size:clamp(1.15rem,3vw,1.5rem); }
+    .panel { background:rgba(25,39,31,.88); border:1px solid rgba(211,235,214,.13); border-radius:20px; padding:clamp(22px,5vw,38px); box-shadow:0 20px 60px #0003; }
+    h2 { margin:0 0 12px; font-size:1.35rem; }
+    p { color:var(--muted); margin:.6rem 0 1rem; }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:28px 0; }
+    .stat { padding:18px 12px; border-radius:14px; background:#ffffff08; text-align:center; }
+    .stat strong { display:block; color:var(--accent); font-size:clamp(1.5rem,5vw,2.1rem); line-height:1.2; }
+    .stat span { color:var(--muted); font-size:.85rem; }
+    footer { margin-top:28px; color:#89988d; font-size:.8rem; }
+    @media(max-width:520px){ main{padding-top:52px}.stats{grid-template-columns:1fr} .stat{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 18px} }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">The private cycling challenge</div>
+    <h1>Hindsight<br>Cycling</h1>
+    <div class="tagline">Four riders. One challenge.</div>
+    <section class="panel">
+      <h2>Ride more. Look back further.</h2>
+      <p>Hindsight Cycling is a private, non-commercial challenge for a small group of friends. Each rider is working towards an annual target, with progress shared across the group.</p>
+      <div class="stats" aria-label="Challenge overview">
+        <div class="stat"><strong>4</strong><span>Riders</span></div>
+        <div class="stat"><strong>1,000</strong><span>Miles per rider</span></div>
+        <div class="stat"><strong>2027</strong><span>Challenge year</span></div>
+      </div>
+      <h2>Every ride counts</h2>
+      <p>The challenge is intended to include road, mountain bike, gravel and e-bike rides. Participants connect their own activity accounts and can compare individual mileage, shared progress and the group leaderboard.</p>
+    </section>
+    <footer>Private group project. Not affiliated with or endorsed by Strava. Any use of Strava data is subject to Strava's approval, API terms and each participant's authorisation.</footer>
+  </main>
+</body>
+</html>
